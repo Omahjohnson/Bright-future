@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright Future Academy</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand">🎓 Bright Future Academy</a>
+      <button class="menu-toggle" id="menu-btn" aria-label="Toggle Menu">&#9776;</button>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Programs</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="subtitle">WELCOME TO</span>
+      <h1>BRIGHT FUTURE ACADEMY 🎓</h1>
+      <p class="tagline">QUALITY EDUCATION, DIGITAL SKILLS & A BRIGHTER TOMORROW</p>
+      <p class="hero-desc">
+        At Bright Future Academy, we are committed to modern and practical education, 
+        providing personalized tutoring, hands-on tech training, and exam preparation for a better future.
+      </p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn-primary">Explore Our Programs &rarr;</a>
+        <a href="#about" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlights">
+    <p class="section-kicker">Better Learning &bull; Brighter Lives &bull; Modern Education 🎓</p>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="icon">📚</div>
+        <h4>Quality Tutoring</h4>
+        <p>Clear, structured, and personalized lessons.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🛡️</div>
+        <h4>Safe Environment</h4>
+        <p>Supportive classrooms for every learner.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">💻</div>
+        <h4>Digital Skills</h4>
+        <p>Practical tech training for modern careers.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">🚀</div>
+        <h4>Modern Methods</h4>
+        <p>Better results through interactive teaching.</p>
+      </div>
+      <div class="value-card">
+        <div class="icon">👥</div>
+        <h4>Community Impact</h4>
+        <p>Empowering local students and families.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="icon">🎯</div>
+          <h3>Our Mission</h3>
+          <p>
+            To provide high-quality academic and digital education through modern, 
+            student-centered teaching practices while creating lasting value for our learners and community.
+          </p>
+        </div>
+        <div class="info-card">
+          <div class="icon">👁️</div>
+          <h3>Our Vision</h3>
+          <p>
+            To be a leading educational academy in Nigeria and beyond, known for 
+            academic excellence, innovation, and student success.
+          </p>
+        </div>
+      </div>
+
+      <div class="tracks-strip">
+        <div class="track-pill">
+          <span class="track-icon">📖</span>
+          <div>
+            <h4>Academic Coaching</h4>
+            <p>(Mathematics, Sciences, English)</p>
+          </div>
+        </div>
+        <div class="track-pill">
+          <span class="track-icon">🖥️</span>
+          <div>
+            <h4>Tech &amp; Digital Literacy</h4>
+            <p>(Web Design, Coding, Office Suite)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="featured-section">
+    <p class="section-kicker">From our classrooms to your career 🎓</p>
+    <h2>Featured Programs at Our Academy</h2>
+
+    <div class="featured-grid">
+
+      <div class="featured-card">
+        <img src="tutoring.jpg" alt="Students studying in classroom" />
+        <div class="featured-body">
+          <div class="icon">📖</div>
+          <h3>ACADEMIC TUTORING</h3>
+          <p>Focused coaching and exam preparation for secondary school students.</p>
+          <a href="#contact" class="card-link">Enroll Now &rarr;</a>
+        </div>
+      </div>
+
+      <div class="featured-card">
+        <img src="tech-skills.jpg" alt="Students learning computer skills" />
+        <div class="featured-body">
+          <div class="icon">💻</div>
+          <h3>TECH &amp; DIGITAL SKILLS</h3>
+          <p>Hands-on bootcamps in web development, graphic design, and computer basics.</p>
+          <a href="#contact" class="card-link">Enroll Now &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <h3>🎓 Bright Future Academy</h3>
+        <p>Quality education, digital skills &amp; a brighter tomorrow.</p>
+        <p class="copyright">&copy; 2026 Bright Future Academy. All rights reserved.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>📧 info@brightfutureacademy.edu.ng</p>
+        <p>📞 +234 701 234 5678</p>
+        <p>📍 24 Education Way, Benin City, Nigeria</p>
+      </div>
+
+      <div class="footer-form">
+        <h4>Send a Quick Inquiry</h4>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Full Name" required />
+          <input type="email" id="email" placeholder="Your Email Address" required />
+          <textarea id="message" rows="2" placeholder="Program of interest..." required></textarea>
+          <button type="submit">Send Message</button>
+          <p id="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
